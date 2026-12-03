@@ -13,6 +13,7 @@
 - [Upute za goste / Guest welcome message template](https://smartstay.ba/resursi/upute-za-goste/)
 - [Self check-in za apartmane / Self check-in guide](https://smartstay.ba/resursi/self-check-in/)
 - [Checklista za čišćenje apartmana / Turnover checklist](https://smartstay.ba/resursi/checklista-za-pripremu-apartmana/)
+- [Automatske poruke za Airbnb i Booking / Automated guest messages for Airbnb and Booking.com](https://smartstay.ba/resursi/automatske-poruke-airbnb-booking/): how to set up scheduled messages on Airbnb and Booking.com, when to send them, and 5 ready guest message templates (BS + EN)
 - [English resources](https://smartstay.ba/en/resources/)
 
 ## Contact

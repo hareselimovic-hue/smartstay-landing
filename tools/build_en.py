@@ -4,6 +4,8 @@
 import re, json, os, sys, glob
 
 sys.path.insert(0, os.path.dirname(__file__))
+# [tim] radi iz bilo kojeg foldera: uvijek iz korijena repoa (smartstay-landing/)
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from i18n_extract import PAGES, h, element_units, attr_units, jsonld_units, script_units, BS_LETTER
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -202,6 +204,7 @@ def build():
         en = en.replace("</head>", alternates(bs_url, en_url) + SWITCH_CSS + "</head>", 1)
         en = add_switcher(en, bs_url, "BS", "Bosanski", "🇧🇦 Bosanska verzija")
         en = en.replace("{ email, source", "{ email, lang: 'en', source")
+        en = en.replace("app.smartstay.ba/start?lang=bs", "app.smartstay.ba/start?lang=en")  # resource CTAs → EN wizard
         os.makedirs(os.path.dirname(out), exist_ok=True)
         open(out, "w", encoding="utf-8", newline="").write(en)
 
