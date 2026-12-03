@@ -600,12 +600,27 @@
     .hero-card .ssv { max-width: none; }
     .hc-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; font-weight: 800; color: var(--navy); letter-spacing: -.01em; line-height: 1.25; }
     .hc-sub { font-size: 15px; color: var(--gray); line-height: 1.6; margin: 8px 0 18px; }
+    .hero-link { font-size: 19px; font-weight: 700; color: var(--navy); line-height: 1.45; margin: 4px 0 16px; }
+    .hc-platforms { display: flex; gap: 8px; margin-bottom: 12px; }
+    .hc-pf { font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; letter-spacing: .01em; }
+    .hc-pf-air { background: #FFF0F1; color: #E0484E; }
+    .hc-pf-bk { background: #EAF1FB; color: #003580; }
     @media (max-width: 960px) {
       .hero { min-height: 0; }
       .hero-card { max-width: 560px; }
+      /* mobitel/tablet: polje za link odmah ispod naslova, prednosti ispod kartice */
+      .hero-layout { gap: 22px; }
+      .hero-layout > .sr:first-child { display: contents; }
+      .hero-eyebrow { order: 1; margin-bottom: 0; }
+      .hero-h1 { order: 2; margin-bottom: 0; }
+      .hero-link { order: 3; margin: 0; }
+      .hero-card { order: 4; }
+      .hero-sub { order: 5; margin-bottom: 0; }
+      .hero-points { order: 6; }
     }
     @media (max-width: 600px) {
-      .hero-sub { margin-bottom: 18px; }
+      .hero-sub { margin-bottom: 0; }
+      .hero-link { font-size: 17px; }
       .hero-card { padding: 22px 18px; border-radius: 22px; }
       .hc-title { font-size: 21px; }
       /* trends: one swipeable row instead of six stacked cards */
@@ -676,6 +691,7 @@
           Automatizujte komunikaciju s&nbsp;gostima<br>
           i <em>unaprijedite njihov boravak.</em>
         </h1>
+        <p class="hero-link">Zalijepite Airbnb ili Booking link, a vodič je gotov za 2&nbsp;minute.</p>
         <p class="hero-sub">
           Digitalni vodič za goste vašeg apartmana ili hotela: check-in upute, WiFi, kućni red i lokalne preporuke na jednom linku, uz AI asistenta koji gostima odgovara na njihovom jeziku. Gosti sve pronađu sami, a vi imate manje poruka.
         </p>
@@ -686,8 +702,9 @@
         </ul>
       </div>
       <div class="hero-card sr sr-d2">
+        <div class="hc-platforms" aria-hidden="true"><span class="hc-pf hc-pf-air">Airbnb</span><span class="hc-pf hc-pf-bk">Booking.com</span></div>
         <h2 class="hc-title">Zalijepite link vašeg oglasa</h2>
-        <p class="hc-sub">Vodič se napravi iz vašeg Airbnb ili Booking oglasa za par minuta. Odmah ga vidite i uredite.</p>
+        <p class="hc-sub">Mi pročitamo oglas i složimo vodič za par minuta. Odmah ga vidite i uredite.</p>
         <div id="vodic" class="ssv" data-kind="CHOOSE"></div>
       </div>
     </div>
