@@ -105,6 +105,12 @@
  "Kućni red za apartmane: besplatan šablon i PDF | SmartStay": "House rules for apartments: free template and PDF | SmartStay",
  "Kućni red za apartmane: gotov šablon na BS i EN (PDF)": "House rules for apartments: template in EN and BS (PDF)",
  "Gotov kućni red za apartman na bosanskom i engleskom: tišina, pušenje, ljubimci, check-out. Kopirajte jednim klikom ili printajte kao PDF. Besplatno.": "Ready-made house rules for your apartment in English and Bosnian: quiet hours, smoking, pets, check-out. Copy in one click or print as a PDF. Free.",
+ "Kućni red za apartmane: besplatan šablon + PDF (BS i EN)": "Free house rules template for apartments + PDF (EN and BS)",
+ "Kućni red za apartman: besplatan šablon na bosanskom i engleskom (tišina, pušenje, ljubimci, check-out). Kopirajte jednim klikom ili sačuvajte kao PDF.": "House rules for your apartment: a free template in English and Bosnian (quiet hours, smoking, pets, check-out). Copy in one click or save as a PDF.",
+ "<button class=\"head-btn primary\" type=\"button\" onclick=\"copyTpl(PAGE_EN ? 'en' : 'both')\">Kopiraj šablon</button><button class=\"head-btn\" type=\"button\" onclick=\"printTpl()\">Printaj ili sačuvaj kao PDF</button><a class=\"head-link\" href=\"#sablon\">Pogledaj šablon ↓</a>": "<button class=\"head-btn primary\" type=\"button\" onclick=\"copyTpl(PAGE_EN ? 'en' : 'both')\">Copy template</button><button class=\"head-btn\" type=\"button\" onclick=\"printTpl()\">Print or save as PDF</button><a class=\"head-link\" href=\"#sablon\">See the template ↓</a>",
+ "Kopiraj šablon": "Copy template",
+ "Printaj ili sačuvaj kao PDF": "Print or save as PDF",
+ "Pogledaj šablon ↓": "See the template ↓",
  "6e4690ba": "Make your guide →",
  "0d1b82a7": "Make your guide for free →",
  "39677bf0": "Digital guides and guest communication for apartments and hotels. In your language, with local support."

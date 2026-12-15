@@ -1,9 +1,13 @@
 {
- "60fd8ba9": "Kućni red za apartmane: gotov šablon na BS i EN (PDF)",
+ "c3eb0764": "Kućni red za apartmane: besplatan šablon + PDF (BS i EN)",
  "b972d437": "<a href=\"/en/resources/house-rules-for-apartments/\">🇬🇧 English version</a>",
  "dd971b0f": "<a href=\"/\">SmartStay</a> / <a href=\"/resursi/\">Resursi</a> / Kućni red",
  "b743939b": "Kućni red za apartmane: besplatan šablon",
  "e7589e30": "Gotov kućni red na bosanskom i engleskom koji možete kopirati, prilagoditi svom apartmanu, poslati gostima ili preuzeti kao PDF i printati.",
+ "c0ffaaa1": "<button class=\"head-btn primary\" type=\"button\" onclick=\"copyTpl(PAGE_EN ? 'en' : 'both')\">Kopiraj šablon</button><button class=\"head-btn\" type=\"button\" onclick=\"printTpl()\">Printaj ili sačuvaj kao PDF</button><a class=\"head-link\" href=\"#sablon\">Pogledaj šablon ↓</a>",
+ "fcf74292": "Kopiraj šablon",
+ "4a155046": "Printaj ili sačuvaj kao PDF",
+ "1fac64a1": "Pogledaj šablon ↓",
  "9ddb1dc5": "SmartStay tim · Objavljeno 6. novembra 2026. · 6 min čitanja",
  "9181670e": "Ukratko",
  "1cd92aa9": "Kućni red (kućna pravila ili pravila za goste) su pravila boravka u apartmanu: tišina, pušenje, posjete, ljubimci, check-out i odgovornost za štetu.",
@@ -164,7 +168,7 @@
  "2af615c6": "Sve što treba provjeriti između dva gosta.",
  "e57e684f": "Varijanta pravila za ljubimce",
  "63f074f0": "Kućni red / House rules",
- "8cb9dc3b": "Gotov kućni red za apartman na bosanskom i engleskom: tišina, pušenje, ljubimci, check-out. Kopirajte jednim klikom ili printajte kao PDF. Besplatno.",
+ "a6da8a7a": "Kućni red za apartman: besplatan šablon na bosanskom i engleskom (tišina, pušenje, ljubimci, check-out). Kopirajte jednim klikom ili sačuvajte kao PDF.",
  "e1bfaebb": "Kućni red za apartmane: besplatan šablon i PDF (BS + EN)",
  "d5153344": "Gotov kućni red na bosanskom i engleskom. Kopirajte, prilagodite i printajte za svoj apartman.",
  "ccbcfa11": "Besplatan šablon kućnog reda za apartmane na bosanskom i engleskom, sa savjetima kako ga napisati i gdje ga staviti."

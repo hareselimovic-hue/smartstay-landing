@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>House rules for apartments: template in EN and BS (PDF)</title>
-  <meta name="description" content="Ready-made house rules for your apartment in English and Bosnian: quiet hours, smoking, pets, check-out. Copy in one click or print as a PDF. Free."/>
+  <title>Free house rules template for apartments + PDF (EN and BS)</title>
+  <meta name="description" content="House rules for your apartment: a free template in English and Bosnian (quiet hours, smoking, pets, check-out). Copy in one click or save as a PDF."/>
   <link rel="canonical" href="https://smartstay.ba/en/resources/house-rules-for-apartments/"/>
   <link rel="icon" href="/favicon.ico" sizes="any"/>
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
@@ -30,7 +30,7 @@
       "description": "A free house rules template for apartments in Bosnian and English, with tips on how to write it and where to put it.",
       "inLanguage": "en",
       "datePublished": "2026-11-06",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-15",
       "image": "https://smartstay.ba/og-image.jpg",
       "mainEntityOfPage": "https://smartstay.ba/en/resources/house-rules-for-apartments/",
       "author": {
@@ -70,6 +70,60 @@
           "item": "https://smartstay.ba/en/resources/house-rules-for-apartments/"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://smartstay.ba/en/resources/house-rules-for-apartments/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are house rules mandatory for an apartment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Platforms like Airbnb and Booking.com ask you to state the basic rules in your listing (smoking, pets, parties, arrival and departure times). Even where they aren't mandatory, clear house rules protect you in a dispute over damage or noise, because the guest can't claim they didn't know."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I charge a guest for breaking the house rules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Extra fees (e.g. for cleaning after smoking, or for damage) can only be claimed if they are clearly stated in the listing before booking and comply with the rules of the platform the guest booked through. If you plan to, state the amount in the listing and in the house rules in advance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I download the house rules as a PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Click “Print / PDF” above the template and choose “Save as PDF” in the print dialog. Pick the pets variant first; the orange parts can be edited after pasting into Word."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages should the house rules be in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At least Bosnian and English. If you have many guests from a particular country (e.g. Turkey, Germany or the Gulf states), it pays to add their language too. In a digital guide this happens automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many rules is too many?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beyond 15–20 rules guests usually don't read to the end. Keep what actually happens in your apartment, and move appliance instructions (washing machine, boiler, TV) to a separate part of the guide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a guest doesn't follow the house rules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First remind them politely by message and point to the rule they received before arrival. If the problem continues or damage occurs, document it (messages, photos) and report it through the platform the guest booked on."
+          }
+        }
+      ]
     }
   ]
 }
@@ -96,6 +150,14 @@
     .nav-links a { display:block; padding:13px 14px; font-size:16px; font-weight:600; color:var(--navy); border-radius:10px; }
     .btn-nav { padding:8px 14px; font-size:13px; margin-left:auto; }
   }
+  /* Akcije šablona u zaglavlju */
+  .head-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:22px; }
+  .head-btn { font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; font-weight:700; padding:11px 18px; border-radius:12px; border:1.5px solid var(--border); background:#fff; color:var(--navy); cursor:pointer; transition:background .2s, border-color .2s; }
+  .head-btn:hover { border-color:var(--navy); }
+  .head-btn.primary { background:var(--orange); border-color:var(--orange); color:#fff; box-shadow:0 4px 16px rgba(255,103,0,.3); }
+  .head-btn.primary:hover { background:var(--orange-2); border-color:var(--orange-2); }
+  .head-link { font-size:14px; font-weight:600; color:var(--navy); text-decoration:underline; text-underline-offset:3px; }
+  @media print { .head-actions { display:none; } }
 </style>
 <!-- i18n --><link rel="alternate" hreflang="bs" href="https://smartstay.ba/resursi/kucni-red-za-apartmane/"/>
   <link rel="alternate" hreflang="en" href="https://smartstay.ba/en/resources/house-rules-for-apartments/"/>
@@ -133,6 +195,7 @@
     <span class="chip chip-orange">Template · BS + EN</span>
     <h1 class="page-h1">House rules for apartments: a free template</h1>
     <p class="page-lead">Ready-made house rules in Bosnian and English that you can copy, adapt to your apartment, send to guests or download as a PDF and print.</p>
+    <div class="head-actions"><button class="head-btn primary" type="button" onclick="copyTpl(PAGE_EN ? 'en' : 'both')">Copy template</button><button class="head-btn" type="button" onclick="printTpl()">Print or save as PDF</button><a class="head-link" href="#sablon">See the template ↓</a></div>
     <p class="meta-line">SmartStay team · Published 6 November 2026 · 6 min read</p>
   </div>
 </header>

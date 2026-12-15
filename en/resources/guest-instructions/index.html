@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Guest instructions: welcome message template | SmartStay</title>
-  <meta name="description" content="Guest instructions for your apartment: what to send before arrival (address, parking, keys, Wi-Fi). A free welcome message template in Bosnian and English."/>
+  <title>Airbnb Guest Welcome Message Template (Copy &amp; Paste)</title>
+  <meta name="description" content="Free guest welcome message template with arrival instructions: address, parking, keys, Wi-Fi. Copy in one click and paste into Airbnb, Booking or WhatsApp."/>
   <link rel="canonical" href="https://smartstay.ba/en/resources/guest-instructions/"/>
   <link rel="icon" href="/favicon.ico" sizes="any"/>
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"/>
@@ -14,8 +14,8 @@
   <meta property="og:site_name" content="SmartStay"/>
   <meta property="og:locale" content="en_GB"/>
   <meta property="og:url" content="https://smartstay.ba/en/resources/guest-instructions/"/>
-  <meta property="og:title" content="Guest instructions for your apartment: welcome message template (BS + EN)"/>
-  <meta property="og:description" content="What to send guests before arrival so they don't call you five times. A ready-made message template in Bosnian and English."/>
+  <meta property="og:title" content="Guest welcome message template with arrival instructions (copy and paste)"/>
+  <meta property="og:description" content="What to send guests before arrival so they don't call you five times. A ready-made welcome message template you can copy in one click."/>
   <meta property="og:image" content="https://smartstay.ba/og-image.jpg"/>
   <meta property="article:published_time" content="2026-11-06"/>
   <meta name="twitter:card" content="summary_large_image"/>
@@ -26,11 +26,11 @@
     {
       "@type": "Article",
       "@id": "https://smartstay.ba/en/resources/guest-instructions/#article",
-      "headline": "Guest instructions for your apartment: welcome message template (BS + EN)",
+      "headline": "Guest welcome message template with arrival instructions (copy and paste)",
       "description": "What to send guests before they arrive at the apartment, when to send it, and a ready-made message template in Bosnian and English.",
       "inLanguage": "en",
       "datePublished": "2026-11-06",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-15",
       "image": "https://smartstay.ba/og-image.jpg",
       "mainEntityOfPage": "https://smartstay.ba/en/resources/guest-instructions/",
       "author": {
@@ -96,6 +96,14 @@
     .nav-links a { display:block; padding:13px 14px; font-size:16px; font-weight:600; color:var(--navy); border-radius:10px; }
     .btn-nav { padding:8px 14px; font-size:13px; margin-left:auto; }
   }
+  /* Akcije šablona u zaglavlju */
+  .head-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:22px; }
+  .head-btn { font-family:'Plus Jakarta Sans',sans-serif; font-size:14px; font-weight:700; padding:11px 18px; border-radius:12px; border:1.5px solid var(--border); background:#fff; color:var(--navy); cursor:pointer; transition:background .2s, border-color .2s; }
+  .head-btn:hover { border-color:var(--navy); }
+  .head-btn.primary { background:var(--orange); border-color:var(--orange); color:#fff; box-shadow:0 4px 16px rgba(255,103,0,.3); }
+  .head-btn.primary:hover { background:var(--orange-2); border-color:var(--orange-2); }
+  .head-link { font-size:14px; font-weight:600; color:var(--navy); text-decoration:underline; text-underline-offset:3px; }
+  @media print { .head-actions { display:none; } }
 </style>
 <!-- i18n --><link rel="alternate" hreflang="bs" href="https://smartstay.ba/resursi/upute-za-goste/"/>
   <link rel="alternate" hreflang="en" href="https://smartstay.ba/en/resources/guest-instructions/"/>
@@ -133,6 +141,7 @@
     <span class="chip chip-orange">Guide + template · BS + EN</span>
     <h1 class="page-h1">Guest instructions for your apartment: what to send before arrival</h1>
     <p class="page-lead">One well-written pre-arrival message replaces ten calls and midnight messages. Here's what it should contain, when to send it, and a ready-made template you can copy.</p>
+    <div class="head-actions"><button class="head-btn primary" type="button" onclick="copyTpl(PAGE_EN ? 'en' : 'both')">Copy template</button><button class="head-btn" type="button" onclick="printTpl()">Print or save as PDF</button><a class="head-link" href="#sablon">See the template ↓</a></div>
     <p class="meta-line">SmartStay team · Published 6 November 2026 · 6 min read</p>
   </div>
 </header>
