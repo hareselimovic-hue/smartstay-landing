@@ -21,7 +21,7 @@
  "5827603a": "Where to put the house rules",
  "f3a08682": "<a href=\"#pitanja\">Frequently asked questions</a>",
  "af0993d4": "House rules template (Bosnian + English)",
- "44fe244e": "Most guests in Bosnia come from abroad, so the template comes in two languages from the start. Click <strong>Copy</strong> and paste it into Word, a message to the guest or your listing; the <strong>Print</strong> button opens a print-ready version (or save it as a PDF).",
+ "1c86175b": "Most guests in Bosnia come from abroad, so the template comes in two languages from the start. Click <strong>Copy</strong> and paste it into Word, a message to the guest or your listing; the <strong>Print</strong> button opens a print-ready version (or save it as a PDF).",
  "ab12c522": "Copy",
  "c6473c22": "Print",
  "662e7bb8": "<button class=\"tpl-btn primary\" type=\"button\" onclick=\"copyTpl('both')\">Copy BS + EN</button>\n          <button class=\"tpl-btn\" type=\"button\" onclick=\"copyTpl('bs')\">BS only</button>\n          <button class=\"tpl-btn\" type=\"button\" onclick=\"copyTpl('en')\">EN only</button>\n          <button class=\"tpl-btn\" type=\"button\" onclick=\"printTpl()\">Print / PDF</button>",
