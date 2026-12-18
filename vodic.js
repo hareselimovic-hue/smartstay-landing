@@ -150,14 +150,14 @@
   }
 
   // ── Price calculators ──────────────────────────────────────────────────────────────────────
-  function aptPrice(n) { var p = n <= 3 ? 13.99 : n <= 10 ? 11.99 : 9.99; return { per: p, total: Math.round(p * n * 100) / 100 }; }
-  // Same as guestio/src/lib/pricing.ts hotelPackage(): above 80 rooms 259 KM + 2 KM per extra room
+  function aptPrice(n) { var p = n <= 3 ? 9.99 : n <= 10 ? 7.99 : 5.99; return { per: p, total: Math.round(p * n * 100) / 100 }; }
+  // Same as guestio/src/lib/pricing.ts hotelPackage(): above 80 rooms 169 KM + 1,50 KM per extra room
   function hotelPkg(rooms) {
-    if (rooms <= 7) return { name: 'Mini', price: 79 };
-    if (rooms <= 15) return { name: EN ? 'Small' : 'Mali', price: 119 };
-    if (rooms <= 40) return { name: EN ? 'Medium' : 'Srednji', price: 179 };
-    if (rooms <= 80) return { name: EN ? 'Large' : 'Veliki', price: 259 };
-    return { name: EN ? 'Large' : 'Veliki', price: Math.round((259 + (rooms - 80) * 2) * 100) / 100, extra: rooms - 80 };
+    if (rooms <= 7) return { name: 'Mini', price: 59 };
+    if (rooms <= 15) return { name: EN ? 'Small' : 'Mali', price: 79 };
+    if (rooms <= 40) return { name: EN ? 'Medium' : 'Srednji', price: 119 };
+    if (rooms <= 80) return { name: EN ? 'Large' : 'Veliki', price: 169 };
+    return { name: EN ? 'Large' : 'Veliki', price: Math.round((169 + (rooms - 80) * 1.5) * 100) / 100, extra: rooms - 80 };
   }
   function plural(n, w) { return n === 1 ? w[0] : w[1]; }
 
@@ -187,7 +187,7 @@
         var pk = hotelPkg(n);
         if (!pk) { total.innerHTML = esc(T.custom); per.textContent = T.customSub; anchor.style.display = 'none'; return; }
         total.innerHTML = fmt(pk.price, pk.price % 1 ? 2 : 0) + ' KM <small>' + esc(T.month) + '</small>';
-        per.textContent = T.pkg.replace('{n}', pk.name) + ' · ' + n + ' ' + plural(n, T.room) + (pk.extra ? (EN ? ' (259 KM + ' + pk.extra + ' × 2 KM)' : ' (259 KM + ' + pk.extra + ' × 2 KM)') : '');
+        per.textContent = T.pkg.replace('{n}', pk.name) + ' · ' + n + ' ' + plural(n, T.room) + (pk.extra ? (EN ? ' (169 KM + ' + pk.extra + ' × 1.50 KM)' : ' (169 KM + ' + pk.extra + ' × 1,50 KM)') : '');
         anchor.style.display = '';
         anchor.textContent = EN ? 'That is ' + fmt(pk.price / n / 30, 2) + ' KM a day per room.' : 'To je ' + fmt(pk.price / n / 30, 2) + ' KM dnevno po sobi.';
       } else {
