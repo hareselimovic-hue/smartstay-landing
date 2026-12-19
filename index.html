@@ -649,6 +649,43 @@
     .btn-nav { padding:8px 14px; font-size:13px; margin-left:auto; }
   }
 </style>
+<style>
+/* HERO: gost na kaucu */
+.hx1 { position:relative; padding-top:72px; color:#fff; }
+.hx1-bg { position:absolute; left:0; right:0; top:72px; width:100%; height:calc(100% - 72px - 92px); object-fit:cover; object-position:50% 42%; filter:sepia(.16) saturate(1.12); background:#1f2531; }
+.hx1-shade { position:absolute; left:0; right:0; top:72px; height:calc(100% - 72px - 92px); background:linear-gradient(90deg,rgba(14,20,34,.78) 0%,rgba(14,20,34,.58) 38%,rgba(14,20,34,.22) 70%,rgba(14,20,34,.16) 100%); }
+.hx1-in { position:relative; padding-top:84px; min-height:560px; }
+.hx-kicker { font-size:15px; font-weight:600; color:rgba(255,255,255,.86); margin-bottom:18px; }
+.hx1 h1 { font-family:'Plus Jakarta Sans',sans-serif; font-weight:800; font-size:clamp(44px,5.6vw,80px); letter-spacing:-.035em; line-height:1.03; color:#fff; margin-bottom:20px; text-wrap:balance; }
+.hx-lead { font-size:20px; line-height:1.55; color:rgba(255,255,255,.93); max-width:440px; }
+.hx1-dock { position:relative; }
+.hx1-bar { background:#fff; border-radius:22px; box-shadow:0 18px 50px rgba(40,30,15,.16); padding:28px 32px; display:grid; grid-template-columns:300px 1fr; gap:36px; align-items:center; color:#1d2a3f; }
+.hx1-txt h2 { font:800 23px/1.25 'Plus Jakarta Sans',sans-serif; color:#0F2F61; letter-spacing:-.015em; }
+.hx1-txt p { font-size:15px; color:#5b6678; line-height:1.5; margin-top:6px; }
+.hx1 .ssv { max-width:none; min-width:0; }
+.hx1 .ssv-platforms { display:none; }
+.hx1 .ssv-input { text-overflow:ellipsis; }
+.hx1-founder { padding-top:30px; padding-bottom:34px; font-size:16px; color:#4a5568; }
+.hx1-founder strong { color:#0F2F61; }
+@media (min-width:961px) {
+  .hx1 .ssv-form { display:grid; grid-template-columns:1fr auto; width:100%; }
+  .hx1 .ssv-form > .ssv-row { width:100%; }
+  .hx1 .ssv-row .ssv-input { flex:1 1 auto; width:100%; }
+}
+@media (max-width:960px) {
+  .hx1::before { content:""; position:absolute; left:0; right:0; top:72px; height:580px; background:#1f2531; }
+  .hx1-bg { top:262px; height:390px; object-position:80% 50%; }
+  .hx1-shade { height:580px; background:linear-gradient(180deg,#1f2531 0,#1f2531 190px,rgba(31,37,49,.45) 270px,rgba(31,37,49,.12) 360px,rgba(31,37,49,.12) 100%); }
+  .hx1-in { height:580px; min-height:0; padding-top:36px; }
+  .hx1 h1 { font-size:44px; margin-bottom:14px; }
+  .hx-kicker { font-size:14px; margin-bottom:12px; }
+  .hx-lead { font-size:17px; }
+  .hx1-dock { margin-top:-64px; }
+  .hx1-bar { grid-template-columns:minmax(0,1fr); gap:16px; padding:22px 18px; }
+  .hx1-txt p { display:none; }
+  .hx1-founder { padding-top:22px; padding-bottom:10px; font-size:15px; }
+}
+</style>
 <!-- i18n --><link rel="alternate" hreflang="bs" href="https://smartstay.ba/"/>
   <link rel="alternate" hreflang="en" href="https://smartstay.ba/en/"/>
   <link rel="alternate" hreflang="x-default" href="https://smartstay.ba/"/>
@@ -680,36 +717,28 @@
 </nav>
 
 <!-- HERO -->
-<section class="hero">
-  <div class="container" style="width:100%">
-    <div class="hero-layout">
-      <div class="sr">
-        <div class="hero-eyebrow">
-          <span class="chip chip-orange">Novo — AI odgovara umjesto vas</span>
-        </div>
-        <h1 class="hero-h1">
-          Automatizujte komunikaciju s&nbsp;gostima<br>
-          i <em>unaprijedite njihov boravak.</em>
-        </h1>
-        <p class="hero-link">Zalijepite Airbnb ili Booking link, a vodič je gotov za 2&nbsp;minute.</p>
-        <p class="hero-sub">
-          Digitalni vodič za goste vašeg apartmana ili hotela: check-in upute, WiFi, kućni red i lokalne preporuke na jednom linku, uz AI asistenta koji gostima odgovara na njihovom jeziku. Gosti sve pronađu sami, a vi imate manje poruka.
-        </p>
-        <ul class="hero-points">
-          <li>5 jezika, prevod automatski</li>
-          <li>AI asistent 24/7</li>
-          <li>Bez aplikacije za goste</li>
-        </ul>
+<section class="hx1">
+  <picture>
+    <source media="(max-width: 960px)" srcset="/gost-kauc-mob.webp"/>
+    <img class="hx1-bg" src="/gost-kauc.webp" alt="Gošća na kauču u apartmanu gleda vodič na telefonu" width="2000" height="1333" fetchpriority="high"/>
+  </picture>
+  <div class="hx1-shade"></div>
+  <div class="container hx1-in">
+    <p class="hx-kicker">Digitalni vodič za goste apartmana i hotela</p>
+    <h1>Gost se odmara.<br>Vi također.</h1>
+    <p class="hx-lead">Sve što gosta zanima, od WiFi-ja do parkinga, na jednom linku i na njegovom jeziku.</p>
+  </div>
+  <div class="container hx1-dock">
+    <div class="hx1-bar">
+      <div class="hx1-txt">
+        <h2>Zalijepite link svog oglasa</h2>
+        <p>Vodič složimo iz vašeg Airbnb ili Booking oglasa.</p>
       </div>
-      <div class="hero-card sr sr-d2">
-        <div class="hc-platforms" aria-hidden="true"><span class="hc-pf hc-pf-air">Airbnb</span><span class="hc-pf hc-pf-bk">Booking.com</span></div>
-        <h2 class="hc-title">Zalijepite link vašeg oglasa</h2>
-        <p class="hc-sub">Mi pročitamo oglas i složimo vodič za par minuta. Odmah ga vidite i uredite.</p>
-        <div id="vodic" class="ssv" data-kind="CHOOSE"></div>
-      </div>
+      <div id="vodic" class="ssv" data-kind="CHOOSE"></div>
     </div>
   </div>
 </section>
+<p class="container hx1-founder"><strong>Napravili domaćini.</strong> Sami vodimo više od 50 apartmana i SmartStay koristimo svaki dan.</p>
 
 <!-- TWO PATHS -->
 <section class="hp-paths" id="pocnite">
@@ -944,6 +973,6 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
 })();
 </script>
-<script src="/vodic.js?v=202612152000" defer></script>
+<script src="/vodic.js?v=202612191600" defer></script>
 </body>
 </html>
