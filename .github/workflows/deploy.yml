@@ -26,11 +26,12 @@ jobs:
             echo "Uploading $file -> $dir"
             # Server vraća 429 kad ide prebrzo: pauza + ponovni pokušaj
             for attempt in 1 2 3 4 5; do
-              resp=$(curl -s -X POST "$CPANEL/execute/Fileman/upload_files" \
+              # "|| true": istek vremena (curl 28) ne smije srušiti cijeli deploy, nego ide novi pokušaj
+              resp=$(curl -s --max-time 180 -X POST "$CPANEL/execute/Fileman/upload_files" \
                 -H "Authorization: $AUTH" \
                 -F "dir=$dir" \
                 -F "overwrite=1" \
-                -F "file-1=@$file")
+                -F "file-1=@$file" || true)
               if echo "$resp" | grep -q '"succeeded":1'; then
                 echo "  OK"
                 sleep 2
@@ -47,13 +48,13 @@ jobs:
           # Kreiraj podfoldere (greška "već postoji" je ok)
           mkdir_remote() {
             local parent="$1" name="$2"
-            curl -s -G "$CPANEL/json-api/cpanel" \
+            curl -s --max-time 60 -G "$CPANEL/json-api/cpanel" \
               -H "Authorization: $AUTH" \
               --data-urlencode "cpanel_jsonapi_apiversion=2" \
               --data-urlencode "cpanel_jsonapi_module=Fileman" \
               --data-urlencode "cpanel_jsonapi_func=mkdir" \
               --data-urlencode "path=$parent" \
-              --data-urlencode "name=$name" > /dev/null
+              --data-urlencode "name=$name" > /dev/null || true
           }
           for d in $(find resursi hoteli apartmani en -type d | sort); do
             mkdir_remote "$ROOT/$(dirname "$d" | sed 's#^\.$##')" "$(basename "$d")"
